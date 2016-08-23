@@ -1,0 +1,3 @@
+Especially when starting a new project with new technology, I will spend more time reading and researching than coding. This obviously isn't reflected in my commits so I will add a comment here each time I work on this project like this...
+
+**8/23/16:** Started this activity log.
