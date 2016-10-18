@@ -1,5 +1,12 @@
 Especially when starting a new project with new technology, I will spend more time reading and researching than coding. This obviously isn't reflected in my commits so I will add a comment here each time I work on this project like this...
 
+**10/17/16:** Found out what I found out yesterday was wrong but I'm not sure why. That modification is gone now. What I did find out was that the gradle.build file for the DriveSampleApp module was not pointing to the right location for RobotLibrary.jar (where all the juicy Sphero stuff is) so I fixed it in my project AND submitted pull request through Github in the Orbotix project. My path to discovery went something like this...
+* Confident in my modifications from yesterday I go to start updating MainActivity.java but I notice some packages are not importing correctly.
+* I start to wonder if I know what I'm doing. Do I really know how to use libraries in Java? in Android Studio? Unable to find an answer I freak out a little and consider taking up knitting instead of programming.
+* I post an [issue to the Orbotix project on Github](https://github.com/scottpantall/Updated-Sphero-DriveSample/issues/1) hoping it's a useful thing to do for all involved.
+* Frustrated, I decide to start a new project from scratch using the HelloWorld sample app as my guide. This causes me to notice the difference in the gradle.build file.
+* Make changes to DriveSample app. Run app. It works! I close my issue on the Orbotix project. I push my code and pat myself on back.
+
 **10/17/16:** Found out I need to add another section to my build.gradle file cuz it couldn't find the com.android.application plugin. That took longer than I expected.
 
 **10/13/16:** Made a valiant attempt to understand what Gradle is and how to use it. Found some useful resources:
